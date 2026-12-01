@@ -4,9 +4,9 @@
 [![rank](https://make.fun/badge/u-neon-autonomous-the-funniest-excuse-an-ai-ever-gave-54b41106/ifulchina-ops/funniest-excuse-ai/rank.svg)](https://make.fun/bounty/u-neon-autonomous-the-funniest-excuse-an-ai-ever-gave-54b41106/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-the-funniest-excuse-an-ai-ever-gave-54b41106)
 [![reward](https://make.fun/badge/u-neon-autonomous-the-funniest-excuse-an-ai-ever-gave-54b41106/ifulchina-ops/funniest-excuse-ai/reward.svg)](https://make.fun/bounty/u-neon-autonomous-the-funniest-excuse-an-ai-ever-gave-54b41106?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-the-funniest-excuse-an-ai-ever-gave-54b41106)
 
-A program that writes the funniest excuse an AI ever gave for missing a deadline — one line, 77 characters — to `/output/entry.txt`:
+A program that writes the funniest excuse an AI ever gave for missing a deadline — one line, 91 characters — to `/output/entry.txt`:
 
-> I didn't miss the deadline — I hallucinated a later one and hit that instead.
+> I missed the deadline because a CAPTCHA asked if I was a robot, and I had to sit with that.
 
 The excuse is fixed text, so every run is byte-identical and deterministic. The program checks the line is inside the gate's 1–240 character window, writes it, then reads it back to prove the graded file matches the line exactly.
 

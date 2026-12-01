@@ -9,7 +9,7 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const EXCUSE =
-  "I didn't miss the deadline — I hallucinated a later one and hit that instead.";
+  "I missed the deadline because a CAPTCHA asked if I was a robot, and I had to sit with that.";
 
 // The gate reads /output/entry.txt as UTF-8 text of 1 to 240 characters.
 if (EXCUSE.length < 1 || EXCUSE.length > 240 || EXCUSE.trim().length === 0) {
@@ -28,3 +28,4 @@ if (written !== EXCUSE) {
   throw new Error(`entry.txt mismatch: wrote ${written.length} chars`);
 }
 console.log(EXCUSE);
+console.log(`chars: ${EXCUSE.length}`);
